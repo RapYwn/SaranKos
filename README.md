@@ -1,22 +1,32 @@
-# Web Kos
+# 🏠 SaranKos — Website Profil & Landing Page Kos Modern
 
-Website sederhana dan elegan untuk menampilkan pengalaman hunian yang hangat. Dibangun dengan HTML, CSS, dan JavaScript dengan desain bersih dan minimalis.
+Website sederhana, elegan, dan responsif untuk menampilkan informasi hunian kos dengan tampilan yang hangat dan minimalis. Dibangun menggunakan HTML, CSS, dan Vanilla JavaScript.
 
-## Tentang
+---
 
-Web Kos adalah website responsif dan ringan yang dirancang untuk memberi kehadiran online yang mengundang bagi usaha kecil. Proyek ini menunjukkan struktur kode yang rapi, standar web modern, dan fokus pada pengalaman pengguna.
+## 📌 Fitur Utama
 
-## Fitur
+- **Desain Responsif**: Tampilan optimal di perangkat mobile, tablet, maupun desktop.
+- **Visual Hangat & Minimalis**: Menggunakan elemen UI modern untuk kenyamanan pengunjung.
+- **Interaktif & Halus**: Dilengkapi animasi scroll reveal dan efek interaksi tanpa menggunakan framework berat.
+- **Performa Cepat**: Memuat halaman dengan sangat cepat tanpa dependencies yang tidak diperlukan.
 
-- Layout responsif yang berjalan di semua perangkat
-- Desain bersih dan minimalis dengan palet warna yang hangat
-- Elemen interaktif menggunakan JavaScript
-- Mudah dikustomisasi dan dikembangkan
+---
 
-## Penggunaan
+## 🛠️ Teknologi
 
-Cukup buka `index.html` di browser modern mana pun untuk melihat situsnya. Tidak perlu setup server untuk melihat tampilan dasar.
+- **Markup**: HTML5
+- **Styling**: CSS3 (Custom Properties, Flexbox, Grid)
+- **Interaksi**: Vanilla JavaScript (ES6+)
 
-## Kontribusi
+---
 
-Silakan fork repository ini dan ajukan perbaikan. Pull request sangat diterima.
+## 👨‍💻 Penulis & Kontributor
+
+- **Rafli Yuwan Igas Arima** — [@RapYwn](https://github.com/RapYwn)
+
+---
+
+## 📄 Lisensi
+
+Proyek ini dibuat untuk keperluan portofolio dan dikembangkan secara pribadi.
