@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SaranKos - Cari kos kosan terdekat di Yogyakarta. Rekomendasi kos dengan harga terjangkau dan fasilitas lengkap.">
+    <meta name="keywords" content="kos, kosan, kos putra, kos putri, kos campur, Yogyakarta, cari kos, tempat tinggal mahasiswa">
+    <meta name="author" content="SaranKos">
+    <meta name="theme-color" content="#f5f1ed">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SaranKos - Cari Kos Terdekat">
+    <meta property="og:description" content="Cari kos kosan terdekat di Yogyakarta dengan harga terjangkau dan fasilitas lengkap.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1200&h=630&fit=crop">
+    <meta property="og:url" content="https://saran-kos.id">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>SaranKos - Cari Kos Terdekat</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="reveal-animations.css">
+    <link rel="stylesheet" href="modern-overrides.css">
+</head>
+<body class="light-mode">
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="SaranKos - Beranda">
+                <i data-lucide="home" aria-hidden="true"></i>
+                <span>SaranKos</span>
+            </a>
+            <div class="nav-links" role="menubar">
+                <a href="#home" class="nav-link active" role="menuitem" aria-current="page">Beranda</a>
+                <a href="#kosan" class="nav-link" role="menuitem">Kosan</a>
+                <a href="#about" class="nav-link" role="menuitem">Tentang</a>
+            </div>
+            <!-- Theme Toggle -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema gelap/terang" aria-pressed="false">
+                <i data-lucide="moon" aria-hidden="true"></i>
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+                <i data-lucide="menu" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" role="menu" aria-label="Mobile menu">
+        <a href="#home" role="menuitem">Beranda</a>
+        <a href="#kosan" role="menuitem">Kosan</a>
+        <a href="#about" role="menuitem">Tentang</a>
+    </div>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" data-reveal="zoom" id="home" role="banner">
+        <!-- Animated background elements -->
+        <div class="hero-bg-elements" aria-hidden="true">
+            <div class="hero-pulse"></div>
+            <div class="hero-pulse hero-pulse-2"></div>
+            <div class="hero-pulse hero-pulse-3"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge" role="status" aria-label="Rekomendasi terbaik">
+                <i data-lucide="sparkles" class="hero-badge-icon" aria-hidden="true"></i>
+                <span>🏠 Temukan Kos Impianmu</span>
+            </div>
+            <h1>Cari Kos <span class="gradient-text">Terdekat</span> dengan Mudah</h1>
+            <p class="hero-subtitle">Dapatkan rekomendasi kos kosan terdekat dari lokasimu dengan harga terjangkau dan fasilitas lengkap.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" id="findNearestBtn" aria-describedby="hero-subtitle">
+                    <i data-lucide="map-pin" aria-hidden="true"></i>
+                    <span>Cari Kos Terdekat</span>
+                </button>
+                <button class="btn btn-secondary" id="showAllBtn">
+                    <i data-lucide="building-2" aria-hidden="true"></i>
+                    <span>Lihat Semua</span>
+                </button>
+            </div>
+            <div class="hero-stats" role="group" aria-label="Statistik platform">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Kos Tersedia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">Yogyakarta</span>
+                    <span class="stat-label">Kota</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4.8</span>
+                    <span class="stat-label">Rating Rata-rata</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card-3d" data-parallax>
+                <div class="hero-card" role="img" aria-label="Gambar kamar kos modern">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&h=500&fit=crop" alt="Kamar kos modern dengan interior nyaman" loading="eager" width="470" height="500">
+                    <div class="hero-card-floating" role="status" aria-label="Rating 4.8 dari 500+ kos">
+                        <i data-lucide="star" aria-hidden="true"></i>
+                        <span>4.8 &middot; 500+ Kos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FILTER SECTION ==================== -->
+    <section data-reveal="fade" class="filters" id="kosan" aria-labelledby="filter-heading">
+        <div class="filters-container">
+            <div class="filters-header">
+                <h2 id="filter-heading">Cari Kosan</h2>
+                <p class="filters-subtitle">Filter berdasarkan tipe, harga, dan urutkan sesuai kebutuhan</p>
+            </div>
+            <div class="filter-grid">
+                <!-- Tipe Kos - Pill Buttons -->
+                <div class="filter-group">
+                    <label for="typeFilter">Tipe Kos</label>
+                    <div class="pill-filter" role="group" aria-label="Filter tipe kos">
+                        <button type="button" class="pill-btn active" data-filter="type" data-value="" aria-pressed="true">Semua</button>
+                        <button type="button" class="pill-btn" data-filter="type" data-value="putra" aria-pressed="false">Putra</button>
+                        <button type="button" class="pill-btn" data-filter="type" data-value="putri" aria-pressed="false">Putri</button>
+                        <button type="button" class="pill-btn" data-filter="type" data-value="campur" aria-pressed="false">Campur</button>
+                    </div>
+                    <select id="typeFilter" class="filter-select-hidden" aria-label="Filter berdasarkan tipe kos" aria-hidden="true" tabindex="-1">
+                        <option value="">Semua Tipe</option>
+                        <option value="putra">Putra</option>
+                        <option value="putri">Putri</option>
+                        <option value="campur">Campur</option>
+                    </select>
+                </div>
+
+                <!-- Harga -->
+                <div class="filter-group">
+                    <label for="minPrice">Harga Min (Rp)</label>
+                    <input type="number" id="minPrice" class="filter-input" placeholder="0" min="0" aria-label="Harga minimum" autocomplete="off">
+                </div>
+
+                <div class="filter-group">
+                    <label for="maxPrice">Harga Max (Rp)</label>
+                    <input type="number" id="maxPrice" class="filter-input" placeholder="5.000.000" min="0" aria-label="Harga maksimum" autocomplete="off">
+                </div>
+
+                <!-- Urutkan -->
+                <div class="filter-group">
+                    <label for="sortFilter">Urutkan</label>
+                    <div class="pill-filter" role="group" aria-label="Urutkan hasil">
+                        <button type="button" class="pill-btn sort-btn active" data-sort="distance" data-value="distance" aria-pressed="true">
+                            <i data-lucide="navigation" aria-hidden="true"></i>
+                            <span>Dekat</span>
+                        </button>
+                        <button type="button" class="pill-btn sort-btn" data-sort="price-asc" data-value="price-asc" aria-pressed="false">
+                            <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                            <span>Termurah</span>
+                        </button>
+                        <button type="button" class="pill-btn sort-btn" data-sort="price-desc" data-value="price-desc" aria-pressed="false">
+                            <i data-lucide="arrow-down-right" aria-hidden="true"></i>
+                            <span>Termahal</span>
+                        </button>
+                        <button type="button" class="pill-btn sort-btn" data-sort="rating" data-value="rating" aria-pressed="false">
+                            <i data-lucide="star" aria-hidden="true"></i>
+                            <span>Rating</span>
+                        </button>
+                    </div>
+                    <select id="sortFilter" class="filter-select-hidden" aria-label="Urutkan kos" aria-hidden="true" tabindex="-1">
+                        <option value="distance">Jarak Terdekat</option>
+                        <option value="price-asc">Harga Terendah</option>
+                        <option value="price-desc">Harga Tertinggi</option>
+                        <option value="rating">Rating Tertinggi</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Filter Actions -->
+            <div class="filter-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="resetFilters">
+                    <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+                    <span>Reset Filter</span>
+                </button>
+                <button type="button" class="btn btn-primary btn-sm" id="applyFiltersBtn">
+                    <i data-lucide="search" aria-hidden="true"></i>
+                    <span>Cari Sekarang</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== KOS LIST ==================== -->
+    <section data-reveal="fade" class="kos-list" aria-label="Daftar kos tersedia">
+        <div class="kos-container">
+            <!-- Loading State -->
+            <div class="loading" id="loading" role="status" aria-live="polite">
+                <div class="spinner" aria-hidden="true"></div>
+                <p>Mencari kos terdekat...</p>
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState" role="status" aria-live="polite">
+                <i data-lucide="search-x" class="empty-icon" aria-hidden="true"></i>
+                <h3>Tidak ada kos ditemukan</h3>
+                <p>Coba ubah filter atau cari di lokasi lain</p>
+                <button class="btn btn-outline" id="clearEmptySearch">
+                    <i data-lucide="refresh-cw" aria-hidden="true"></i>
+                    <span>Reset Pencarian</span>
+                </button>
+            </div>
+
+            <!-- Results Header -->
+            <div class="kos-header">
+                <h3 id="kosTitle">Semua Kosan</h3>
+                <span class="kos-count" id="kosCount" aria-live="polite">0 kos ditemukan</span>
+            </div>
+
+            <!-- Card Grid -->
+            <div class="kos-grid" id="kosGrid" role="list" aria-label="Daftar kos tersedia">
+                <!-- Cards will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="about" aria-label="Footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo" aria-label="SaranKos - Beranda">
+                        <i data-lucide="home" aria-hidden="true"></i>
+                        <span>SaranKos</span>
+                    </a>
+                    <p>Membantu kamu menemukan kos terdekat dengan mudah dan cepat.</p>
+                    <div class="social-links" role="group" aria-label="Ikuti kami">
+                        <a href="#" class="social-link" aria-label="Instagram"><i data-lucide="instagram" aria-hidden="true"></i></a>
+                        <a href="#" class="social-link" aria-label="WhatsApp"><i data-lucide="message-circle" aria-hidden="true"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Tautan</h4>
+                        <a href="#home">Beranda</a>
+                        <a href="#kosan">Kosan</a>
+                        <a href="#about">Tentang</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Kontak</h4>
+                        <a href="mailto:hello@koskerja.id">hello@koskerja.id</a>
+                        <a href="tel:+62812345678">+62 812 3456 78</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SaranKos. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL DETAIL KOS ==================== -->
+    <div class="modal" id="kosModal" role="dialog" aria-labelledby="modalTitle" aria-modal="true" aria-hidden="true" tabindex="-1">
+        <div class="modal-overlay" id="modalOverlay" data-action="close-modal"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Tutup detail kos">
+                <i data-lucide="x" aria-hidden="true"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be rendered by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST ==================== -->
+    <div class="toast" id="locationToast" role="alert" aria-live="polite">
+        <i data-lucide="map-pin" aria-hidden="true"></i>
+        <span id="toastMessage">Mengambil lokasi...</span>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="reveal-animations.js" defer></script>
+</body>
+</html>
